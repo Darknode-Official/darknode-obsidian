@@ -49,3 +49,6 @@ Correcting the live GitHub repository name and description requires an owner
 action (the agent is restricted to local work and does not change the remote).
 Residual: until the owner renames/re-describes the remote, the public repo
 still reads "Darknode OS ... security tools".
+
+> **Status note (2026-12-26):** done. The repository is now `darknode-obsidian` with a
+> corrected description.
