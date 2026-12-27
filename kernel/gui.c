@@ -377,7 +377,7 @@ static void draw_welcome(int wid, int cx, int cy, int cw, int ch) {
     fb_text(cx, y, "code -- just raw x86 metal.", T_TEXT); y += 24;
     fb_text(cx, y, "> Custom kernel with scheduler", T_TEXT); y += 16;
     fb_text(cx, y, "> VFS with ramfs and devfs", T_TEXT); y += 16;
-    fb_text(cx, y, "> Full TCP/IP networking stack", T_TEXT); y += 16;
+    fb_text(cx, y, "> IPv4, UDP, ARP, DHCP and DNS", T_TEXT); y += 16;
     fb_text(cx, y, "> ATA disk and NE2000 NIC drivers", T_TEXT); y += 16;
     fb_text(cx, y, "> 28-command built-in shell", T_TEXT); y += 16;
     fb_text(cx, y, "> Graphical desktop environment", T_TEXT); y += 24;
@@ -938,9 +938,9 @@ static void draw_browser(int wid, int cx, int cy, int cw, int ch) {
     fb_fill_rect(px, py, cw - 48, 2, T_ACCENT);
     py += 10;
     fb_text(px, py, "D A R K N O D E", T_ACCENT); py += 24;
-    fb_text(px, py, "Security Operating System", T_TEXT); py += 20;
-    fb_text(px, py, "The platform for ethical hacking", T_DIM); py += 16;
-    fb_text(px, py, "and cybersecurity education.", T_DIM); py += 28;
+    fb_text(px, py, "A from-scratch x86 kernel", T_TEXT); py += 20;
+    fb_text(px, py, "Built for learning how an", T_DIM); py += 16;
+    fb_text(px, py, "operating system works.", T_DIM); py += 28;
 
     /* CTA buttons */
     fb_fill_rect(px, py, 110, 24, T_ACCENT);
