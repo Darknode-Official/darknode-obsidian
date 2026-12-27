@@ -8,6 +8,7 @@ Obsidian"** and is NOT the shipping product. This memo was prepared by an
 engineering agent from reproduced source evidence; the recommendation below was
 accepted by the owner.
 **Date prepared:** 2026-10-04. **Date signed:** 2026-10-04.
+**Status note (2026-12-26):** this repository is now `Darknode-Official/darknode-obsidian`; the name `darknode-os` belongs to the Linux distribution.
 
 ---
 

@@ -29,7 +29,7 @@ decision about what "Darknode OS" is as a product.
 - A standalone i686 (32-bit x86) kernel. Freestanding: built with
   `-ffreestanding -nostdlib`, no libc, no external dependencies.
 - Boots via GRUB using the **multiboot2** protocol.
-- ~9,250 lines of C, C headers, and NASM assembly (`make loc`).
+- ~9,400 lines of C, C headers, and NASM assembly (`make loc`).
 - Author: Darknode-Official. Version 0.1.0.
 
 ## What is NOT here (explicit non-goals)
@@ -89,8 +89,10 @@ make loc        # count lines of source
 ```
 
 Prebuilt `.elf`/`.iso` images are **not** committed to this repository; they are
-reproducible build outputs. They should be downloaded from the repository's
-Releases (to be published by the maintainer). See
+reproducible build outputs. The
+[v0.1.0 release](https://github.com/Darknode-Official/darknode-obsidian/releases/tag/v0.1.0)
+has a `darknode-os.iso` from 2026-09-20, which predates the October memory-safety
+fixes; build from source to get those. See
 [`docs/DECISION-MEMO-DO-001.md`](docs/DECISION-MEMO-DO-001.md).
 
 ## Implemented subsystems (from source)
@@ -160,4 +162,4 @@ real stack.
 
 ## License
 
-See [`LICENSE`](LICENSE).
+No license file is included yet.
